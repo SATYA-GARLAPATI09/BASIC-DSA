@@ -25,3 +25,4 @@ for i in range(len(list1)):
         print("Element found at index:", i)
         break
 print(sys.getsizeof(list1)-56)
+print(sys.getsizeof(list1)-56)
