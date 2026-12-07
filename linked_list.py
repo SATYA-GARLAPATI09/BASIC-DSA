@@ -20,3 +20,8 @@ while current is not None:
     print(current.value)
     current = current.next
 
+# append in beginning of the linked list
+
+new_node = Node(5)
+new_node.next = head
+head = new_node
